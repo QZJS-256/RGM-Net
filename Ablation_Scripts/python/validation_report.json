@@ -1,0 +1,25 @@
+{
+  "syntax_checked": [
+    "SefMIC_main_for_DHMC_Kidney_GMVAE_ablation.py",
+    "SefMIC_model_modules_GMVAE2_ablation.py",
+    "training_testing_for_SefMIC_GMVAE.py",
+    "verify_ablation_files.py"
+  ],
+  "head_arguments": [
+    "bags_len",
+    "base_model",
+    "batch_size",
+    "class_num",
+    "dis_rate_lamda",
+    "feat_dim",
+    "gmvae_k",
+    "model_stats",
+    "non_cluster_len",
+    "self",
+    "use_distance_reweight",
+    "use_psl",
+    "use_soft_assignment"
+  ],
+  "main_uses_local_ablation_model": true,
+  "main_uses_local_training_module": true
+}

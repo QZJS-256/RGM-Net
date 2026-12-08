@@ -1,0 +1,3 @@
+python DGR-MIL.py > DGR-MIL_s73_R42.log 2>&1
+
+python DTFD-MIL.py > DTFD-MIL_s73_R42.log 2>&1

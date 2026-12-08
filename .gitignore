@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Compiled binaries / CUDA kernels
+*.obj
+*.pyd
+*.so
+*.dll
+*.exe
+
+# Weights, features and experiment outputs (never publish these)
+*.pth
+*.pt
+*.ckpt
+*.npy
+*.npz
+*.h5
+*.pkl
+*.xlsx
+*.csv
+checkpoints/
+results/
+logs/
+*.log
+
+# Local editor / OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Backups and nested archives (cannot be audited for anonymity)
+*.bak_*
+*.zip
+*.ttf
